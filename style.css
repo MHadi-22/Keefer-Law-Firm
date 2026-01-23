@@ -1,0 +1,263 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    width: 100%;
+    background-color: white;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+
+.wrapper {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+}
+
+header {
+    padding: 20px;
+}
+
+.left-section img {
+    max-width: 100%;
+    height: auto;
+}
+
+.right-section h3 {
+    font-weight: 900;
+    color: rgb(155, 7, 7);
+    font-size: clamp(16px, 3vw, 23px);
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 9px;
+    margin-bottom: 10px;
+}
+
+.right-section h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.right-section p {
+    font-size: clamp(14px, 2.5vw, 20px);
+    font-weight: 600;
+    color: rgb(49, 44, 44);
+}
+
+.navbar {
+    background-color: rgb(128, 13, 13);
+    width: 100%;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: auto;
+}
+
+.navbar a {
+    font-size: clamp(12px, 2vw, 16px);
+    color: #F7F4F4 !important;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: block;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: grey !important;
+}
+
+.rm {
+    padding: 20px;
+}
+
+.main-content img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.bts {
+    background-image: url(form_bg.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+
+.main {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.left-main h2 {
+    background-color: rgb(155, 7, 7);
+    color: white;
+    padding: 10px 20px;
+    font-size: clamp(18px, 3vw, 24px);
+}
+
+.right-main h2 {
+    font-size: clamp(20px, 3.5vw, 25px);
+}
+
+.right-main span {
+    color: rgb(19, 19, 102);
+    font-size: clamp(24px, 4vw, 35px);
+    font-weight: 800;
+}
+
+.information {
+    margin: 15px 0;
+}
+
+.information p {
+    font-size: clamp(14px, 2.5vw, 20px);
+    line-height: 1.5;
+}
+
+.information span {
+    font-weight: 700;
+}
+
+.left-container label {
+    font-size: clamp(14px, 2vw, 17px);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.left-container input {
+    width: 100%;
+    max-width: 400px;
+    height: 35px;
+    padding: 5px;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.right-container img {
+    max-width: 180px;
+    height: auto;
+    transform: rotate(15deg);
+}
+
+.jungkook textarea {
+    width: 100%;
+    min-height: 85px;
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: 600;
+    padding: 10px;
+    resize: vertical;
+}
+
+
+.right-suga button {
+    padding: 12px 20px;
+    background-color: rgb(155, 7, 7);
+    color: white;
+    font-size: clamp(14px, 2.5vw, 20px);
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+.right-suga button img {
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+
+.thv {
+    padding: 20px;
+}
+
+.practice-heading {
+    font-size: clamp(20px, 3.5vw, 24px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.practice-heading span {
+    color: #8B0000;
+}
+
+.practice-button {
+    background-color: grey;
+    padding: 12px;
+    border-left: 12px solid #8B0000;
+    margin-bottom: 10px;
+}
+
+.button-text {
+    color: white;
+    font-weight: bold;
+    font-size: clamp(14px, 2vw, 16px);
+}
+
+.learn-more {
+    background: none;
+    border: none;
+    color: white;
+    font-size: clamp(11px, 1.8vw, 13px);
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.social-heading h4 {
+    font-size: clamp(18px, 3vw, 25px);
+    font-weight: 900;
+    text-align: center;
+}
+
+.social-heading span {
+    color: #8B0000;
+}
+
+.social-icons img {
+    max-width: 40px;
+}
+
+
+@media (max-width: 768px) {
+    header,
+    .rm,
+    .thv {
+        padding: 15px;
+    }
+
+    .right-section h1,
+    .right-section p {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    h1, h2, h3 {
+        text-align: center;
+    }
+
+    .practice-button {
+        padding: 10px;
+    }
+}
+
+@media (min-width: 1600px) {
+    body {
+        display: flex;
+        justify-content: center;
+    }
+}
